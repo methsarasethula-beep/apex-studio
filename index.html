@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Studio | Web Design &amp; Frontend Development</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">Apex<span>Studio</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#work">Selected Work</a>
+        <a href="#quote">Start a Project</a>
+      </nav>
+      <a href="#quote" class="btn btn-primary nav-cta">Get a Quote</a>
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="badge">Frontend &amp; Responsive Web</span>
+        <h1>Fast, Clean Websites Built to Turn Visitors Into Clients</h1>
+        <p>
+          I craft responsive, modern web experiences using semantic HTML, CSS, and interactive
+          JavaScript—tailored for small businesses, brands, and creators.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View Work</a>
+          <a href="#quote" class="btn btn-outline">Request Estimate</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="metric-row">
+          <div>
+            <strong>100%</strong>
+            <span>Mobile Responsive</span>
+          </div>
+          <div>
+            <strong>&lt; 1.2s</strong>
+            <span>Lightweight Load</span>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <p class="hero-card-title">What Every Build Includes</p>
+        <ul class="check-list">
+          <li>Clean, maintainable code structure</li>
+          <li>Interactive UI &amp; smooth navigation</li>
+          <li>Cross-browser &amp; mobile layout testing</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Core Services</h2>
+        <p>Practical frontend solutions focused on usability, speed, and clear calls to action.</p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <h3>Business &amp; Landing Pages</h3>
+          <p>High-clarity websites that explain your offer, build trust, and capture leads.</p>
+        </article>
+        <article class="service-card">
+          <h3>Interactive Storefronts &amp; Menus</h3>
+          <p>Category filtering, live carts, and smooth interactive flows without bloat.</p>
+        </article>
+        <article class="service-card">
+          <h3>UI Redesign &amp; Responsiveness</h3>
+          <p>Fixing cramped layouts, broken mobile views, and outdated visual hierarchy.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="work">
+    <div class="container">
+      <div class="section-head">
+        <h2>Selected Work</h2>
+        <p>Filter sample builds by category to preview layout styles and interactive features.</p>
+      </div>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button type="button" class="tab-btn active" data-filter="all">All Projects</button>
+        <button type="button" class="tab-btn" data-filter="ecommerce">Storefronts</button>
+        <button type="button" class="tab-btn" data-filter="hospitality">Cafe &amp; Booking</button>
+        <button type="button" class="tab-btn" data-filter="landing">Landing Pages</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="quote">
+    <div class="container quote-grid">
+      <div class="quote-info">
+        <h2>Start a Project</h2>
+        <p>
+          Choose what you need below to see an instant scope summary and send a project brief.
+        </p>
+        <div class="live-preview-box" id="scopeSummary">
+          <span>Selected Scope</span>
+          <strong id="summaryText">Landing Page &bull; Standard Timeline &bull; $150–$300</strong>
+        </div>
+      </div>
+
+      <form class="quote-form" id="quoteForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="Kasun Silva" required />
+          </div>
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="kasun@example.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="projectType">Project Type</label>
+            <select id="projectType">
+              <option value="Landing Page|$150–$300" selected>Landing Page</option>
+              <option value="Multi-Section Business Site|$250–$500">Multi-Section Business Site</option>
+              <option value="Interactive Catalog / Menu UI|$300–$600">Interactive Catalog / Menu UI</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="deliverySpeed">Delivery Speed</label>
+            <select id="deliverySpeed">
+              <option value="Standard Timeline" selected>Standard (5–7 days)</option>
+              <option value="Priority Timeline">Priority (2–3 days)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="projectNotes">Project Details</label>
+          <textarea id="projectNotes" rows="3" placeholder="Tell me about your business, goals, or reference style..."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary full-width">Send Project Brief</button>
+        <p class="status-msg" id="quoteStatus" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Apex Studio &mdash; Frontend Portfolio Sample</span>
+      <span>HTML5 &bull; CSS3 &bull; Vanilla JavaScript</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
